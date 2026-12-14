@@ -8,6 +8,7 @@ qwen4-cad-combined.env
 *.log
 *.jsonl
 !training/*.jsonl
+training/fs2freecad_translator.py
 *.pt
 *.safetensors
 *.bin

@@ -14,7 +14,8 @@ were done on the 170 workstation with `poros`.
   loss 0.0450 (base 0.1420). See `make_topup.py`.
 - The corpora are included in `training/`: `training_chats_r2.jsonl` (the main
   CADFS-derived corpus) and `training_chats_r2_topup.jsonl` (the targeted API
-  top-up). They are CC-BY-4.0, not MIT — see `THIRD_PARTY_NOTICES.md`.
+  top-up). They are CC-BY-4.0, not MIT. Source, authors, paper and citation are
+  in `training/PROVENANCE.md`.
 - The exported adapter is merged into BF16 and baked to Xenithium's native W4A8
   format (int8 PLE, BF16 trunk) for serving on two Intel Arc Pro B70 cards, TP2.
   The DFlash2 drafter is served alongside it.
