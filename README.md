@@ -80,6 +80,16 @@ A full, proven example is in `complex_qwen4_cad.py`: a planetary gearbox reducer
 with base plate, ring gear, sun gear, three planet gears, carrier plate, output
 shaft, finned housing and top cover.
 
+## Model weights on Hugging Face
+
+The validated **CAD-only r2** bake is published at
+[`muni501/qwen4-freecad-cad-r2-baked`](https://huggingface.co/muni501/qwen4-freecad-cad-r2-baked).
+It is the exact Xenithium W4A8 / int8 PLE `qwen4_exp` model (57 GB, TP2 on two
+Intel Arc Pro B70 cards, DFlash2 drafter) that produced the 5/5 bare-prompt and
+10-solid planetary-gearbox results below. Its Hugging Face model card documents
+the format, serving settings, FreeCAD system prompt and training attribution.
+The experimental combined Blender+Hermes bake is not published.
+
 ## Serving and evaluation
 
 - Endpoint: `http://192.168.1.175:8002/v1/chat/completions`, model name `cad-qwen4`.
