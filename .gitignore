@@ -3,6 +3,8 @@ model-sync/
 apple/
 .mimosa/
 eval-output/
+qwen4-cad-blender.env
+qwen4-cad-combined.env
 *.log
 *.jsonl
 *.pt
