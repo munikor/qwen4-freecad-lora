@@ -12,6 +12,9 @@ were done on the 170 workstation with `poros`.
 - Round 2: a 180-step top-up from the round-1 adapter at lr 1e-4, with a corpus
   that heavily targets the exact FreeCAD API mistakes seen in round 1. Held-out
   loss 0.0450 (base 0.1420). See `make_topup.py`.
+- The corpora are included in `training/`: `training_chats_r2.jsonl` (the main
+  CADFS-derived corpus) and `training_chats_r2_topup.jsonl` (the targeted API
+  top-up). They are CC-BY-4.0, not MIT — see `THIRD_PARTY_NOTICES.md`.
 - The exported adapter is merged into BF16 and baked to Xenithium's native W4A8
   format (int8 PLE, BF16 trunk) for serving on two Intel Arc Pro B70 cards, TP2.
   The DFlash2 drafter is served alongside it.

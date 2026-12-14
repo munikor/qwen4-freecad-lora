@@ -8,7 +8,9 @@ weights, LoRA adapters or training datasets are redistributed here.
 | --- | --- | --- |
 | [`Qwen/Qwen4-35B-A3B`](https://huggingface.co/Qwen/Qwen4-35B-A3B) | base model for the CAD LoRA trained on 170 | Apache-2.0 |
 | `poros` / `Xenithium` | local training and serving toolchains, not vendored here | see their own licenses |
-| CADFS (VladPyatov) | dataset used as a training-data reference, translated locally, not redistributed | CC-BY-4.0 |
+| CADFS (VladPyatov) | source of the translated FreeCAD examples in the `training/` corpora | CC-BY-4.0 |
 
 The base model license is permissive Apache-2.0. The MIT license in `LICENSE`
-applies only to the original code in this repository.
+applies only to the original code in this repository. The JSONL files under
+`training/` are derived training data and remain CC-BY-4.0; reuse requires
+attribution to VladPyatov's CADFS.

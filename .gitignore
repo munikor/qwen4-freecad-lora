@@ -7,6 +7,7 @@ qwen4-cad-blender.env
 qwen4-cad-combined.env
 *.log
 *.jsonl
+!training/*.jsonl
 *.pt
 *.safetensors
 *.bin
