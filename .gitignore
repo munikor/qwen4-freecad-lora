@@ -1,0 +1,17 @@
+# Large/unrelated artifacts
+model-sync/
+apple/
+.mimosa/
+eval-output/
+*.log
+*.jsonl
+*.pt
+*.safetensors
+*.bin
+*.rad
+*.glb
+*.stl
+*.png
+*.FCStd
+__pycache__/
+*.pyc
